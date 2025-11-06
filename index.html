@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify – Web player: música para todas as pessoas</title>
+    <link rel="stylesheet" href="spotifystyle.css">
+    <link rel="stylesheet"
+  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kode+Mono:wght@400..700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kode+Mono:wght@400..700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+<!--FONT: font-family: "Lato", sans-serif;-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kode+Mono:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+<!--font-family: "Poppins", sans-serif;-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kode+Mono:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+
+
+
+<link rel="icon" sizes="32x32" type="image/png" href="https://open.spotifycdn.com/cdn/images/favicon32.b64ecc03.png"/>
+
+</head>
+<body>
+   <div class="grid-container">
+
+        <div class="fundo A">
+          
+            <i class='bx bx-home'></i>
+            <label> Início </label>
+           
+            <i class='bx bx-search'></i>
+            <Label> Buscar </Label>
+
+        </div>
+
+        
+        <div class="fundo B"> 
+
+         
+
+          
+          <div class="seta-de-volta">
+            <div class="seta A">
+                <i class='bx bx-chevron-left'></i>
+              </div>
+              <div class="seta B">
+                <i class='bx bx-chevron-right'></i>
+              </div>
+        </div>
+    
+    
+    
+    
+        
+    
+        <div class="opcoes">
+    
+            <div class="op planos-premium">
+              <p>
+                Ver planos Premium
+    
+              </p>
+              
+            </div>
+            <div class="op instalar-aplicativo">
+              <p>
+                Instalar Aplicativo
+              </p>
+            </div>
+            <div class="op notificacao">
+              <i class='bx bxs-bell'></i>
+            </div>
+            <div class="op perfil">
+              <img src="https://images-cdn.9gag.com/photo/a07RbGn_700b.jpg">
+            </div>
+          </div>
+    
+
+        
+
+          <div class="iniciotocadosrecentemente">
+                <div class="musica A">
+                  <img src="https://i.scdn.co/image/ab67616d0000b27381d97a31253b898bc4149195">
+                  <label>Fe3O4: BREAK</label>
+                </div>
+                <div class="musica B">
+                  <img src="https://i.scdn.co/image/ab67616d0000b273470d0ba5f707b141d1337cf2">
+                  <label>Born to Be</label>
+                </div>
+                <div class="musica C">
+                  <img src="https://i.scdn.co/image/ab67616d0000b273bd8c739ce7e59ae9414c7a26">
+                  <label>With You-th</label>
+                </div>
+                <div class="musica D">
+                  <img src="https://i.scdn.co/image/ab67616d0000b2732bca95a658fdf653a35a3710">
+                <label>ROCK-STAR</label>
+                </div>
+                <div class="musica E">
+                  <img src="https://i.scdn.co/image/ab67616d0000b273a0df2d59f0ae9426cba3eb36">
+                  <label>Crazy in Love</label>
+                </div>
+                <div class="musica F">
+                  <img src="https://i.scdn.co/image/ab67616d0000b273e27ba26bc14a563bf3d09882">
+                  <label>5-STAR</label>
+                </div>
+                <div class="musica G">
+                  <img src="https://i.scdn.co/image/ab67616d00001e029d28fd01859073a3ae6ea209">
+                  <label>NJWMX</label>
+                </div>
+                <div class="musica H">
+                  <img src="https://i.scdn.co/image/ab67616d0000b273110f5426b8c149e80804912a">
+                  <label>EASY</label>
+                </div>
+          </div>
+
+
+
+          <div class="tocadosrecentemente">
+
+            <h1 class="h1A">Tocados Recentemente</h1>
+            <h1 class="h1B">Mostrar tudo</h1>
+          </div>
+
+
+          <div class="mixealbuns">
+            <div class="mix A">
+              <div class="imagem">
+                <img src="https://i.scdn.co/image/ab67616d0000b273d112b7516a0a23058a819764">
+              </div>
+
+              <div class="label">
+                <br>
+                <label class="namemusic">I GOT YOU</label>
+                <br>
+                
+                
+                <label class="autor">TWICE</label>
+              </div>
+
+
+
+            </div>
+
+            <div class="mix B">
+              <div class="imagem">
+                <img src="https://i.scdn.co/image/ab67616d0000b273f4c454405a471d4e650484bc">
+              </div>
+
+              <div class="label">
+                <br>
+                <label class="namemusic">RINGO</label>
+                <br>
+                
+                <label class="autor">ITZY</label>
+              </div>
+
+            </div>
+
+            <div class="mix C">
+             
+                <div class="imagem">
+                  <img src="https://i.scdn.co/image/ab67616d0000b273579e945923463492cb43a5ce">
+                </div>
+               
+                <div class="label">
+                  <br>
+                  <label class="namemusic">PERFECT WORLD</label>
+                  <br>
+                  
+                  <label class="autor">TWICE</label>
+                </div>
+              
+            </div>
+
+            <div class="mix D">
+
+              <div class="imagem">
+                <img src="https://i.scdn.co/image/ab67616d0000b27324e7d3f6bcc7f5594638a4f0">
+              </div>
+
+              <div class="label">
+                <br>
+                <label class="namemusic">BETTER UP</label>
+                <br>
+                <label class="autor">BABYMONSTER</label>
+              </div>
+            </div>
+
+
+          </div>
+
+          <div class="episodios">
+            <h1 class="h1A">Episódios para você</h1>
+            <h1 class="h1B">Mostrar tudo</h1>
+          </div>
+         
+          <div class="mixealbuns">
+          
+
+            <div class="mix A">
+
+              <div class="imagem">
+                <img src="https://i.scdn.co/image/ab6765630000ba8a6ec40787dd453da90cb3f872">
+              </div>
+
+              <div class="label">
+                <br>
+                <label class="namemusic">Flow Sport Club</label>
+                <br>
+                <label class="autor">Estúdios Flow</label>
+              </div>
+            </div>
+
+            <div class="mix B">
+
+              <div class="imagem">
+                <img src="https://i.scdn.co/image/ab67656300005f1f11bcdb0577b867bebbe167c0">
+              </div>
+
+              <div class="label">
+                <br>
+                <label class="namemusic">Inteligência Ltda.</label>
+                <br>
+                <label class="autor">Rogério Vilela</label>
+              </div>
+            </div>
+
+            <div class="mix C">
+
+              <div class="imagem">
+                <img src="https://i.scdn.co/image/ab6765630000ba8ada018f5c18ecebc5d3ff3b59">
+              </div>
+
+              <div class="label">
+                <br>
+                <label class="namemusic">Podpah</label>
+                <br>
+                <label class="autor">Podpah</label>
+              </div>
+            </div>
+
+
+            <div class="mix D">
+
+              <div class="imagem">
+                <img src="https://i.scdn.co/image/ab6765630000ba8a29534d8b9e2804724aaf569e">
+              </div>
+
+              <div class="label">
+                <br>
+                <label class="namemusic">Ciência Sem Fim</label>
+                <br>
+                <label class="autor">Estúdios Flow</label>
+              </div>
+            </div>
+           
+
+
+          
+
+          </div>
+
+          
+
+        </div><!--Fim do fundo B-->
+       
+
+        
+      
+
+
+    <div class="fundo C">
+
+      <div class="menu-fixo">
+        
+        <div class="menu">
+
+              <div class="biblioteca-menu">
+                <i class='bx bx-library'></i>
+                <label>Sua Biblioteca</label>
+              </div>
+
+              <div class="arrow-plus">
+                <i class='bx bx-plus'></i>
+                <i class='bx bx-right-arrow-alt'></i>
+
+              </div>
+        </div><!--Fim Menu-->
+      </div><!--Fim Menu-fixo-->
+
+      <div class="Menu-Playlists">
+
+        <div class="Playlist">
+          <label>Playlists</label>
+        </div>
+        <div class="Artistas">
+          <label>Artistas</label>
+        </div>
+        <div class="Albuns">
+          <label>Álbuns</label>
+        </div>
+
+      </div> <!--Fim Menu-Playlist-->
+
+      <div class="Menu-Search">
+
+        <div class="Search">
+          <i class='bx bx-search'></i>
+        </div>
+
+        <div class="recentes">
+          <label>Recentes</label>
+          <i class='bx bx-menu'></i>
+        </div>
+
+      </div> <!--Fim Menu-Search-->
+
+
+
+
+  
+      <div class="Seguidos">
+          <div class="Seguidos-art A">
+            <img src="https://i.scdn.co/image/ab67616d0000b273470d0ba5f707b141d1337cf2">
+          </div><!--Seguidos A-->
+          
+
+          <div class="labeltxt">
+            <label class="Album-Musica-Seguidos"> Born to Be </label><br>
+           <label class="Artista-Seguidos">Album • ITZY</label>
+          </div>
+
+
+
+          <div class="Seguidos-art B">
+            <img src="https://i2o.scdn.co/image/ab67706c0000cfa37807bb051cad9310851827e4">
+          </div><!--Seguidos A-->
+          
+
+          <div class="labeltxt">
+            <label class="Album-Musica-Seguidos"> Young Posse </label><br>
+           <label class="Artista-Seguidos">Artista</label>
+          </div>
+
+
+
+
+
+
+          <div class="Seguidos-art C">
+            <img src="https://i.scdn.co/image/ab67616d00001e0296d36aec71bf25f59df5cc96">
+          </div><!--Seguidos A-->
+          
+
+          <div class="labeltxt">
+            <label class="Album-Musica-Seguidos"> KISS OF LIFE </label><br>
+           <label class="Artista-Seguidos">Artista</label>
+          </div>
+
+
+          <div class="Seguidos-art D">
+            <img src="https://i.scdn.co/image/ab67616d0000b2734b32002f8a5e4ee2a5db5ace">
+          </div><!--Seguidos A-->
+          
+
+          <div class="labeltxt">
+            <label class="Album-Musica-Seguidos"> expérgo </label><br>
+           <label class="Artista-Seguidos">Álbum • NMIXX</label>
+          </div>
+
+
+
+
+          <div class="Seguidos-art E">
+            <img src="https://i.scdn.co/image/ab6761610000517465a8f088eccf78b3fdfc26c0">
+          </div><!--Seguidos A-->
+          
+
+          <div class="labeltxt">
+            <label class="Album-Musica-Seguidos"> SEULGI</label><br>
+           <label class="Artista-Seguidos">Álbum </label>
+          </div>
+
+
+
+          <div class="Seguidos-art F">
+            <img src="https://i.scdn.co/image/ab67616d00001e0296d36aec71bf25f59df5cc96">
+          </div><!--Seguidos A-->
+          
+
+          <div class="labeltxt">
+            <label class="Album-Musica-Seguidos"> KISS OF LIFE </label><br>
+           <label class="Artista-Seguidos">Artista</label>
+          </div>
+
+
+
+
+
+
+
+      </div> <!--Fim Seguidos-->
+
+    
+
+
+
+      </div> <!--Fim Fundo C-->
+
+   </div>
+</body>
+</html>
